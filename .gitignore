@@ -1,0 +1,26 @@
+# Python environments and caches (regenerable)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Claude Code session state (local)
+.claude/
+
+# Backups and Insync temp files
+*.bak
+*.bak.*
+.~*.insyncdl
+
+# Secrets
+.env
+
+# Alex's own scratch file (his saved copy of the test page source, 2026-11-09). Not ours to commit or move.
+/tmp.txt
+*.egg-info/
+build/
+
+.github-share-export

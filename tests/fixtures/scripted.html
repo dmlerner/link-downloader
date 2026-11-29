@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head><title>Links added by JavaScript</title></head>
+<body>
+<p>Static text, no links.</p>
+<ul id="list"></ul>
+<script>
+  // Insert the links after a delay, as search result pages do after their API call.
+  setTimeout(function () {
+    var links = [
+      ["magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=One", "One"],
+      ["magnet:?xt=urn:btih:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb&dn=Two", "Two"],
+      ["files/report.pdf", "Report"]
+    ];
+    var ul = document.getElementById("list");
+    links.forEach(function (l) {
+      var a = document.createElement("a");
+      a.href = l[0];
+      a.textContent = l[1];
+      var li = document.createElement("li");
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+  }, 500);
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ldl"
+version = "0.1.0"
+description = "Download every file a list of links or a page points to; hand torrents to qBittorrent."
+requires-python = ">=3.11"
+dependencies = ["requests", "beautifulsoup4", "yt-dlp", "gallery-dl", "websocket-client"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+ldl = "ldl.cli:main"
+
+[tool.setuptools]
+packages = ["ldl"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

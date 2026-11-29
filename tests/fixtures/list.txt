@@ -1,0 +1,9 @@
+Some links I collected:
+
+https://example.com/a.zip
+  magnet:?xt=urn:btih:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa&dn=A
+
+https://example.com/download?id=3
+(see https://example.com/b.pdf).
+https://example.com/a.zip
+https://example.com/c.torrent

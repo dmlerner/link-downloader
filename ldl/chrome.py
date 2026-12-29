@@ -30,7 +30,7 @@ from requests.cookies import RequestsCookieJar, create_cookie
 from .inputs import HTML_TYPES
 
 DEFAULT_CDP_URL = "http://127.0.0.1:9333"
-LAUNCHER = "~/bin/launch_chrome.sh"
+LAUNCHER = "~/Drive/life/devtools/automation-chrome/bin/launch_chrome.sh"
 QUIET_S = 0.5  # the network must be idle this long after the load event
 NAV_TIMEOUT_S = 60  # Page.navigate (redirects, a slow server) before giving up
 COMMAND_TIMEOUT_S = 15
